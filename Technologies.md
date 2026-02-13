@@ -1,4 +1,4 @@
-# Les technologies utilisées sont :
+# Les technologies utilisées
 
 - **Back-end :** API Symfony avec sa base de données PostgreSQL
 - **Front-end :** Interfaçage avec Twig + react native
@@ -6,7 +6,7 @@
 - **Linter :** PHPStan et CodeSniffer
 - **Documentation :** Doxygen
 
-# Détail du choix des technologies :
+# Détail du choix des technologies
 
 - **Symfony :** Framework de php choisi pour sa scalabilité qui correspond à l'ampleur du projet demandé.
 - **PostgreSQL :** Base de donnée s'adaptant au mieux à ce framework symfony qui tout autant adapté à un lourd projet.
