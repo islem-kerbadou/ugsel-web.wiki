@@ -1,10 +1,11 @@
 # Les technologies utilisées
 
 - **Back-end :** API Symfony avec sa base de données PostgreSQL
-- **Front-end :** Interfaçage avec Twig + react native
+- **Front-end :** Interfaçage avec Twig + react native + Bootstrap
 - **Test unitaires :** PHPUnit
 - **Linter :** PHPStan et CodeSniffer
 - **Documentation :** Doxygen
+
 
 # Détail du choix des technologies
 
